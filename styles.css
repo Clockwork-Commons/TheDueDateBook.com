@@ -162,3 +162,22 @@ td:empty { height: 2.8rem; }
   body { background: #fff; font-size: 11pt; }
   .page-head, .sheet.tint { background: #fff; }
 }
+
+/* print first (the publisher, 2026-12-18) */
+.navbuy { background: var(--yel); color: var(--ink) !important; padding: 0.25rem 0.7rem !important; }
+.navbuy:hover { background: var(--red); color: #fff !important; box-shadow: none !important; }
+.pick { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 26rem); gap: 2.2rem; justify-content: center; align-items: center; background: var(--bone); border: 4px solid var(--ink); box-shadow: 10px 10px 0 var(--yel2); padding: 1.8rem; margin: 1.8rem auto; max-width: 48rem; }
+.pick img { display: block; box-shadow: 8px 8px 0 var(--ink); }
+.pick h3 { font-size: 1.7rem; margin: 0.2rem 0; }
+.pick p { font: 1rem/1.5 var(--ui); margin: 0 0 0.9rem; }
+.pick .who { font: 600 0.75rem var(--ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); margin: 0; }
+.pick .price { font: 1.6rem var(--display); margin: 0 0 0.6rem; }
+.pick .teamline { font-weight: 600; margin: 1rem 0 0; }
+.ask { background: var(--yel); padding: 2.4rem 0; }
+.ask-grid { display: grid; grid-template-columns: 7.5rem minmax(0, 34rem); gap: 1.8rem; align-items: center; justify-content: center; }
+.ask-grid img { display: block; box-shadow: 6px 6px 0 var(--ink); }
+.ask-line { font: 1.45rem/1.25 var(--display); margin: 0 0 1rem; }
+.ask .small { color: var(--ink); margin: 0.9rem 0 0; }
+.ask .btn-line:hover { background: var(--ink); color: var(--yel); }
+.hide { display: none; }
+@media (max-width: 46rem) { .pick { grid-template-columns: 1fr; } .pick img { max-width: 11rem; } .ask-grid { grid-template-columns: 1fr; } .ask-grid img { max-width: 6rem; } }
