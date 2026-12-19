@@ -147,7 +147,7 @@ td:empty { height: 2.8rem; }
 /* footer */
 .foot { background: var(--ink); color: #d9d2c4; padding: 2.4rem 0; font: 0.88rem/1.55 var(--ui); }
 .foot a { color: var(--yel); }
-.foot-grid { display: grid; grid-template-columns: 16rem 1fr; gap: 2rem; }
+.foot-grid { display: grid; grid-template-columns: 19rem 1fr; gap: 2rem; }
 .imprint { display: flex; gap: 0.9rem; align-items: flex-start; }
 .imprint p, .fine p { margin: 0 0 0.7rem; }
 
@@ -185,3 +185,6 @@ td:empty { height: 2.8rem; }
 .ask .btn-line:hover { background: var(--ink); color: var(--yel); }
 .hide { display: none; }
 @media (max-width: 46rem) { .pick { grid-template-columns: 1fr; } .pick img { max-width: 11rem; } .ask-grid { grid-template-columns: 1fr; } .ask-grid img { max-width: 6rem; } }
+
+.nw { white-space: nowrap; }
+.imprint p { margin: 0 0 0.9rem; }
