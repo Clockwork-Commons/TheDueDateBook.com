@@ -72,6 +72,8 @@ h3 { font-size: 1.1rem; margin: 0 0 0.3rem; }
 .page-head { background: var(--yel); padding: 2.6rem 0 2.4rem; }
 .page-head h1 { font-size: clamp(2rem, 5.5vw, 3.2rem); margin: 0 0 0.7rem; }
 .page-head a { color: var(--ink); }
+.page-head a.btn-solid { color: var(--yel); }
+.page-head a.btn-solid:hover { color: #fff; }
 .dek { font-size: 1.3rem; line-height: 1.4; margin: 0; }
 .meta { font: 0.9rem var(--ui); margin: 1rem 0 0; }
 .origin { display: inline-block; font: 600 0.72rem var(--ui); letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.55rem; margin: 0 0 0.9rem; background: var(--ink); color: var(--yel); }
@@ -152,7 +154,9 @@ td:empty { height: 2.8rem; }
 @media (max-width: 46rem) {
   body { font-size: 1.12rem; }
   .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-cover { max-width: 13rem; }
+  .hero { padding: 2rem 0 2.6rem; }
+  .hero-cover { max-width: 17rem; margin-inline: auto; }
+  .hero-cover img { box-shadow: 10px 10px 0 var(--ink); }
   .foot-grid { grid-template-columns: 1fr; }
   .particulars > div { grid-template-columns: 1fr; gap: 0.2rem; }
   .toc .chs { columns: 1; }
