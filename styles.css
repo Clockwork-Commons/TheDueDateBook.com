@@ -189,3 +189,24 @@ td:empty { height: 2.8rem; }
 
 .nw { white-space: nowrap; }
 .imprint p { margin: 0 0 0.9rem; }
+
+/* the phone menu: one row, "Buy the book" and a Menu button, no script (Dec 23). Shown only once the site has pages to list */
+.phone-menu { display: none; }
+@media (max-width: 46rem) {
+  .masthead { position: relative; z-index: 5; }
+  .masthead nav.wide { display: none; }
+  .phone-menu { display: flex; align-items: center; gap: 0.6rem; margin-left: auto; font: 600 min(0.9rem, 3.5vw) var(--ui); }
+  .mast:has(.phone-menu) { flex-wrap: nowrap; gap: 0.6rem; }
+  .mast:has(.phone-menu) .brand { font-size: min(1.05rem, 4vw); gap: 0.45rem; line-height: 1.05; }
+  .mast:has(.phone-menu) .brand > span { width: min-content; }
+  .phone-menu .navbuy { text-decoration: none; white-space: nowrap; padding: 0.42rem min(0.7rem, 2.4vw) !important; }
+  .phone-menu summary { display: flex; align-items: center; gap: 0.5rem; cursor: pointer; list-style: none; color: var(--bone); border: 2px solid var(--yel); padding: 0.3rem min(0.65rem, 2.2vw); }
+  .phone-menu summary::-webkit-details-marker { display: none; }
+  .phone-menu summary:hover, .phone-menu details[open] summary { color: var(--yel); }
+  .menu-icon { width: 15px; height: 2px; background: currentColor; box-shadow: 0 -5px 0 currentColor, 0 5px 0 currentColor; }
+  .phone-menu nav { display: grid; gap: 0; position: absolute; left: 0; right: 0; top: 100%; padding: 0.3rem 1.25rem 0.9rem; background: var(--ink); border-bottom: 4px solid var(--red); font-size: 1.05rem; }
+  .phone-menu nav a { padding: 0.7rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.16); }
+  .phone-menu nav a:last-child { border-bottom: 0; }
+  .phone-menu nav a[aria-current], .phone-menu nav a:hover { box-shadow: none; }
+}
+@media (max-width: 23rem) { .mast:has(.phone-menu) .brand img { display: none; } }
